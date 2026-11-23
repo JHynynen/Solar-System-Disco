@@ -1,0 +1,14 @@
+Physics, showcasing conditions on different planets
+
+gravity
+	jumping
+	dropping objects
+	throwing objects
+light
+	passively shown on the ground and objects
+	worklights can be toggled
+?pressure
+	a gauge?
+	show something getting crushed
+?temperature
+	show something melting
