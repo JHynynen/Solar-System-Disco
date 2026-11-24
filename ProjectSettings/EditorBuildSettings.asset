@@ -12,8 +12,14 @@ EditorBuildSettings:
     path: Packages/com.vrsystems.cardboard-calibration/Runtime/Ruler/Ruler_Scene_ydpi.unity
     guid: 30d963e1496906d4ca8e63ee73bd4b2e
   - enabled: 1
-    path: Assets/Scenes/Yeah.unity
-    guid: b2ff46780aad26b49ab2438f724e47b9
+    path: Assets/Scenes/physics showcase/physics showcase.unity
+    guid: a685ab484690c68459a22d181aefe7c4
+  - enabled: 1
+    path: Assets/Scenes/physics showcase/mars.unity
+    guid: 3577303f4d70ed44eb2be573ae5c1006
+  - enabled: 1
+    path: Assets/Scenes/physics showcase/venus.unity
+    guid: e160cde975f924a43834481353f00f05
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: ea038ade32a58e342b1bd92ac25e0560, type: 2}

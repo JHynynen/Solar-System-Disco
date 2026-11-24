@@ -3,7 +3,11 @@ using UnityEngine.Events;
 
 public class singleUseButton : Interactive
 {
-    [SerializeField] UnityEvent pressed;
+    public UnityEvent pressed;
+
+    void Start(){
+        pressed = new UnityEvent();
+    }
 
     public new void Interact(){
         pressed.Invoke();

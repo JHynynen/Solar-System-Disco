@@ -1,7 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Events;
 
 public enum InteractMode
 {
@@ -37,8 +36,6 @@ public class CameraInteract : MonoBehaviour
     bool rollReset = true;
 
     gazeable latestGazed;
-    UnityEvent gazeEntered;
-    UnityEvent gazeExited;
 
     public static RaycastHit GetLatestHit() { return hit; }
     public static Transform GetPlayerTransform()
@@ -50,15 +47,13 @@ public class CameraInteract : MonoBehaviour
     private void Start()
     {
         instance = this;
-        gazeEntered = new UnityEvent();
-        gazeExited = new UnityEvent();
     }
 
     void Update()
     {
-        if (Physics.Raycast(transform.position, transform.forward, out hit, maxInteractDistance, interactLayer) && (hit.transform.GetComponent<Interactive>() || hit.transform.GetComponent<gazeable>()))
+        if (Physics.Raycast(transform.position, transform.forward, out hit, Mathf.Infinity, interactLayer) && hit.transform.GetComponent<Interactive>())
         {
-            if (hit.transform.GetComponent<Interactive>() && (!selected || hit.transform.gameObject != selected.gameObject))
+            if (hit.transform.GetComponent<Interactive>() && (!selected || hit.transform.gameObject != selected.gameObject) && (hit.distance <= maxInteractDistance || hit.transform.GetComponent<gazeable>()))
             {
                 selected = hit.transform.GetComponent<Interactive>();
                 lastMode = selected.interactModeOverride;
@@ -73,22 +68,10 @@ public class CameraInteract : MonoBehaviour
                 timer = Time.time;
                 startAngle = transform.rotation.eulerAngles.z > 180 ? transform.rotation.eulerAngles.z - 360 : transform.rotation.eulerAngles.z;
             }
-            else if (hit.transform.GetComponent<gazeable>() && (!latestGazed || hit.transform.gameObject != latestGazed.gameObject)){
-                latestGazed = hit.transform.gameObject.GetComponent<gazeable>();
-                gazeEntered.AddListener(latestGazed.OnGazeEnter);
-                gazeExited.AddListener(latestGazed.OnGazeExit);
-                gazeEntered.Invoke();
-                Debug.Log("Gaze entered");
-            }
         }
         else if (selected)
         {
             selected = null;
-        }
-        else if (latestGazed){
-            Debug.Log("Gaze exited");
-            gazeExited.Invoke();
-            latestGazed = null;
         }
 
         reticle.SetActive(selected && lastMode == InteractMode.Dwell);

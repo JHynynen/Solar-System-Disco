@@ -1,7 +1,7 @@
 Physics, showcasing conditions on different planets
 
 gravity
-	jumping
+	?jumping
 	dropping objects
 	throwing objects
 light
@@ -12,3 +12,16 @@ light
 	show something getting crushed
 ?temperature
 	show something melting
+
+
+
+planeetat
+mars:
+	-60C
+	0.38g
+	0.59 valo
+
+venus:
+	464C
+	0.9g
+	0.017 valo
