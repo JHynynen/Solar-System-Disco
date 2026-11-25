@@ -93,8 +93,8 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 20201, guid: 0000000000000000f000000000000000, type: 0}
-  m_LightingSettings: {fileID: 0}
+  m_LightingDataAsset: {fileID: 112000000, guid: 2a099c2e335775e409c28d6da5b6bc1b, type: 2}
+  m_LightingSettings: {fileID: 4890085278179872738, guid: 9dd0ec7f16b7e60468c9fcf661552f5a, type: 2}
 --- !u!196 &4
 NavMeshSettings:
   serializedVersion: 2
@@ -119,101 +119,6 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
---- !u!1001 &73701875
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 636858926516927298, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Name
-      value: earth
-      objectReference: {fileID: 0}
-    - target: {fileID: 1042971338685173759, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_text
-      value: "Keskiet\xE4isyys: 0 metri\xE4\nKeskil\xE4mp\xF6: 15 \xB0C\nPainovoima:
-        1g\nAuringon teho: 1 kertainen maahan verrattuna"
-      objectReference: {fileID: 0}
-    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Color.b
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Color.g
-      value: 0.67128533
-      objectReference: {fileID: 0}
-    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Color.r
-      value: 0.34433958
-      objectReference: {fileID: 0}
-    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Intensity
-      value: 10.65
-      objectReference: {fileID: 0}
-    - target: {fileID: 2262344775384172136, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: 06c4d2bd829c600449d2e4c29f2ff40a, type: 2}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 57.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 72
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 30.3
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4749952185143294352, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_text
-      value: "\n                                     I   Maapallo\n                               
-        --      --\n                                     I"
-      objectReference: {fileID: 0}
-    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: info
-      value: Earth
-      objectReference: {fileID: 0}
-    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: scene
-      value: physics showcase
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
 --- !u!1 &205998838 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6657374891776648303, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
@@ -301,89 +206,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 482300, guid: 15fcd94adb15b48f7bb4a80622ae7046, type: 3}
   m_PrefabInstance: {fileID: 297035082}
   m_PrefabAsset: {fileID: 0}
---- !u!1001 &509804217
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 636858926516927298, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Name
-      value: venus
-      objectReference: {fileID: 0}
-    - target: {fileID: 1042971338685173759, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_text
-      value: "Keskiet\xE4isyys: 41 miljoonaa kilometri\xE4\nKeskil\xE4mp\xF6: 464
-        \xB0C\nPainovoima: 0.90g\nAuringon teho: 0.017 kertainen maahan verrattuna"
-      objectReference: {fileID: 0}
-    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_Color.g
-      value: 0.9584883
-      objectReference: {fileID: 0}
-    - target: {fileID: 2262344775384172136, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: 'm_Materials.Array.data[0]'
-      value: 
-      objectReference: {fileID: 2100000, guid: fa5b560ae83cc494c90818f8f94ef55d, type: 2}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -27
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 76
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: 46.7
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4749952185143294352, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: m_text
-      value: "\n                                     I   Venus\n                               
-        --      --\n                                     I"
-      objectReference: {fileID: 0}
-    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: info
-      value: Venus
-      objectReference: {fileID: 0}
-    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
-      propertyPath: scene
-      value: venus
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
 --- !u!1 &798234977
 GameObject:
   m_ObjectHideFlags: 0
@@ -463,6 +285,184 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &1233552588
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 636858926516927298, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Name
+      value: earth
+      objectReference: {fileID: 0}
+    - target: {fileID: 1042971338685173759, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_text
+      value: "Keskiet\xE4isyys: 0 metri\xE4\nKeskil\xE4mp\xF6: 15 \xB0C\nPainovoima:
+        1g\nAuringon teho: 1 kertainen maahan verrattuna"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Color.g
+      value: 0.67128533
+      objectReference: {fileID: 0}
+    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Color.r
+      value: 0.34433958
+      objectReference: {fileID: 0}
+    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Intensity
+      value: 10.65
+      objectReference: {fileID: 0}
+    - target: {fileID: 2262344775384172136, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 06c4d2bd829c600449d2e4c29f2ff40a, type: 2}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 3.9
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 55.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -67.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.94330764
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.33065227
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.027349759
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.009586756
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4749952185143294352, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_text
+      value: "\n                                     I   Maapallo\n                               
+        --      --\n                                     I"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: info
+      value: Earth
+      objectReference: {fileID: 0}
+    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: scene
+      value: physics showcase
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+--- !u!1001 &1264040026
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 636858926516927298, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Name
+      value: venus
+      objectReference: {fileID: 0}
+    - target: {fileID: 1042971338685173759, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_text
+      value: "Keskiet\xE4isyys: 41 miljoonaa kilometri\xE4\nKeskil\xE4mp\xF6: 464
+        \xB0C\nPainovoima: 0.90g\nAuringon teho: 0.017 kertainen maahan verrattuna"
+      objectReference: {fileID: 0}
+    - target: {fileID: 1641081611940124064, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Color.g
+      value: 0.9584883
+      objectReference: {fileID: 0}
+    - target: {fileID: 2262344775384172136, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: fa5b560ae83cc494c90818f8f94ef55d, type: 2}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -27
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 76
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 46.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.23081248
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.11774739
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.8603613
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.43890733
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4749952185143294352, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_text
+      value: "\n                                     I   Venus\n                               
+        --      --\n                                     I"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: info
+      value: Venus
+      objectReference: {fileID: 0}
+    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: scene
+      value: venus
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
 --- !u!1 &1485177119
 GameObject:
   m_ObjectHideFlags: 0
@@ -1135,5 +1135,5 @@ SceneRoots:
   - {fileID: 7291124075429702698}
   - {fileID: 798234980}
   - {fileID: 2112868732}
-  - {fileID: 73701875}
-  - {fileID: 509804217}
+  - {fileID: 1233552588}
+  - {fileID: 1264040026}

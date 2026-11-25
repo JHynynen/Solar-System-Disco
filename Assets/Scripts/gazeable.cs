@@ -29,11 +29,6 @@ public class gazeable : Interactive
 
     }
 
-    void LateUpdate() {
-        // billboard it
-        transform.LookAt(Camera.main.transform.position, Vector3.up);
-    }
-
     public new void Interact(){
         SceneManager.LoadScene(scene);
     }
