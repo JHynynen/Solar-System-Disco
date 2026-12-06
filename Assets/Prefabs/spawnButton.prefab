@@ -398,9 +398,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eb1ad1bca478ee647b32b5c45aad832c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  interactModeOverride: 3
+  interactModeOverride: 2
   twistMultiplierOverride: 0
   dwellTimerOverride: 0
-  coord: {fileID: 0}
   physicsCubePrefab: {fileID: 4201120160105627552, guid: 9f0b6a6bae3dffd4795d93aed856e483, type: 3}
   spawnLocation: {fileID: 6078322135682674281}

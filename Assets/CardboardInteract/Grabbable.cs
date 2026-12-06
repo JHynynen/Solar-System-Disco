@@ -5,9 +5,10 @@ public class Grabbable : Interactive
     [SerializeField] float grabSpeed = 5f;
     public bool useGravity = true;
     static Transform grabbed = null;
-    static Transform cam = null;
+    static Camera cam = null;
     Rigidbody rb;
-    float grabDistance = 0f;
+    Vector3 targetPoint = new Vector3(-6.15f,2f,0f);
+    //float grabDistance = 0f;
 
     private void Start()
     {
@@ -19,7 +20,7 @@ public class Grabbable : Interactive
         if (grabbed != transform)
         {
             grabbed = transform;
-            grabDistance = Vector3.Distance(cam.position, transform.position);
+            //grabDistance = Vector3.Distance(cam.transform.position, transform.position);
         }
         else
             grabbed = null;
@@ -28,14 +29,14 @@ public class Grabbable : Interactive
     void Update()
     {
         if (!cam && Camera.main)
-            cam = Camera.main.transform;
+            cam = Camera.main;
 
         rb.useGravity = grabbed != transform && useGravity;
 
         if (grabbed == transform)
         {
-            Vector3 targetPoint = cam.position + cam.forward * grabDistance;
-            Debug.Log(targetPoint);
+            //Vector3 targetPoint = cam.transform.position + cam.transform.forward * grabDistance;
+            //Debug.LogFormat("cam.forward: {0}, cam.position: {1}, grabDistance: {2}, self.position: {3}", cam.transform.forward, cam.transform.position, grabDistance, transform.position);
             rb.linearVelocity = (targetPoint - transform.position) * grabSpeed;
         }
     }
