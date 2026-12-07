@@ -119,6 +119,11 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &122522630 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 636858926516927298, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+  m_PrefabInstance: {fileID: 1039465410}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &606433512
 GameObject:
   m_ObjectHideFlags: 0
@@ -716,7 +721,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Tervetuloa!\n\nT\xE4ss\xE4 sovelluksessa p\xE4\xE4set kokemaan, millaista
     muiden planeettojen pinnalla on!\n\nOlet t\xE4ll\xE4 hetkell\xE4 viel\xE4 maapallolla,
-    joten kaiken pit\xE4isi tuntua normaalilta.\n\nVoit kokeilla t\xE4t\xE4 oikealla
+    joten kaiken pit\xE4isi tuntua normaalilta.\n\nVoit kokeilla t\xE4t\xE4 vasemmalla
     puolella olevalla napilla ja kuutiolla.\n\nKatso oikealle, niin selit\xE4n miten
     p\xE4\xE4set muille planeetoille!"
   m_isRightToLeft: 0
@@ -798,6 +803,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 960040890}
   m_CullTransparentMesh: 1
+--- !u!1001 &1039465410
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 636858926516927298, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_Name
+      value: jupiter
+      objectReference: {fileID: 0}
+    - target: {fileID: 1042971338685173759, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_text
+      value: "Keskiet\xE4isyys: 714 miljoonaa kilometri\xE4\nKeskil\xE4mp\xF6: -185
+        \xB0C\nPainovoima: 2.528g\nAuringon teho: 25 miljoonasosaa maasta"
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -50.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 68.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -51.7
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4749952185143294352, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: m_text
+      value: "\n                                     I   Jupiter\n                               
+        --      --\n                                     I"
+      objectReference: {fileID: 0}
+    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: info
+      value: Jupiter
+      objectReference: {fileID: 0}
+    - target: {fileID: 6746652022989635295, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
+      propertyPath: scene
+      value: jupiter
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
 --- !u!1001 &1095815352
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1247,19 +1327,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.23081248
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.11774739
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.8603613
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.43890733
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1529,6 +1609,10 @@ PrefabInstance:
     - target: {fileID: 4201120160105627552, guid: 9f0b6a6bae3dffd4795d93aed856e483, type: 3}
       propertyPath: m_Name
       value: testikuutio
+      objectReference: {fileID: 0}
+    - target: {fileID: 4201120160105627552, guid: 9f0b6a6bae3dffd4795d93aed856e483, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2064,7 +2148,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Make the opaque deer clear!
+  m_text: "Y\xF6!"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2091,8 +2175,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 13.56
-  m_fontSizeBase: 13.56
+  m_fontSize: 43
+  m_fontSizeBase: 43
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2261,19 +2345,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.6636419
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.3665585
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.5708011
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.31527847
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2285,7 +2369,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3173057192867067167, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: -82.7
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4749952185143294352, guid: b73dda32702ddb84cacd49694d94d0b3, type: 3}
       propertyPath: m_text
@@ -2729,6 +2813,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 904828303}
     - target: {fileID: 6645551121500265890, guid: e7fce2f2ee2bddb4cb1fa244684b1136, type: 3}
+      propertyPath: planets.Array.size
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6645551121500265890, guid: e7fce2f2ee2bddb4cb1fa244684b1136, type: 3}
       propertyPath: 'planets.Array.data[0]'
       value: 
       objectReference: {fileID: 772142787}
@@ -2736,6 +2824,10 @@ PrefabInstance:
       propertyPath: 'planets.Array.data[1]'
       value: 
       objectReference: {fileID: 2118195965}
+    - target: {fileID: 6645551121500265890, guid: e7fce2f2ee2bddb4cb1fa244684b1136, type: 3}
+      propertyPath: 'planets.Array.data[2]'
+      value: 
+      objectReference: {fileID: 122522630}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3034,11 +3126,12 @@ SceneRoots:
   - {fileID: 1114156967}
   - {fileID: 1959933259}
   - {fileID: 1889505844}
+  - {fileID: 904828307}
   - {fileID: 1441550587}
   - {fileID: 1197796910925091918}
   - {fileID: 1417251482}
+  - {fileID: 1039465410}
   - {fileID: 6398449268439080982}
-  - {fileID: 904828307}
   - {fileID: 606433514}
   - {fileID: 2180346636902932674}
   - {fileID: 2136652214}

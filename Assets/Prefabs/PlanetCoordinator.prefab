@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 649404540989369959}
   m_Layer: 0
   m_Name: PlanetCoordinator
-  m_TagString: Untagged
+  m_TagString: GameController
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -45,8 +45,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   spawnButton: {fileID: 0}
-  physicsCubePrefab: {fileID: 4201120160105627552, guid: 9f0b6a6bae3dffd4795d93aed856e483, type: 3}
-  planets: []
+  sun: {fileID: 0}
   gravity: 1
   temperature: 1
   lightScale: 1

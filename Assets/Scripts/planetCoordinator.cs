@@ -4,7 +4,6 @@ public class planetCoordinator : MonoBehaviour
 {
     [SerializeField] GameObject spawnButton;
     [SerializeField] Light sun;
-    [SerializeField] GameObject[] planets;
     [SerializeField] float gravity;
     [SerializeField] float temperature;
     [SerializeField] float lightScale;
@@ -14,10 +13,5 @@ public class planetCoordinator : MonoBehaviour
     {
         Physics.gravity = Vector3.down * gravity * 9.81f;
         sun.intensity = lightScale;
-    }
-
-    void Update()
-    {
-        
     }
 }

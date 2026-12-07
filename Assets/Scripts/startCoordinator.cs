@@ -26,12 +26,6 @@ public class startCoordinator : MonoBehaviour
         nightButton.GetComponent<singleUseButton>().pressed.AddListener(nightButtonPressed);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
-
     public void nightButtonPressed(){
         RenderSettings.skybox = nightSky;
         sun.enabled = false;

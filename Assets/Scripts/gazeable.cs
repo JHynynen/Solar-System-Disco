@@ -9,6 +9,7 @@ public class gazeable : Interactive
     bool isDisplaying;
     [SerializeField] string info;
     [SerializeField] string scene;
+    private Camera cam;
 
     void Start()
     {
@@ -16,6 +17,8 @@ public class gazeable : Interactive
         interactor = Camera.main.GetComponentsInChildren<CameraInteract>()[0];
         infoScreen.enabled = false;
         isDisplaying = false;
+        cam = Camera.main;
+        transform.LookAt(cam.transform, Vector3.up);
     }
 
     void Update(){
