@@ -29,4 +29,10 @@ venus:
 Jupiter:
 	-185C
 	2.582g
-	0.00000003692716383507 valo
+	0.0369822 valo
+
+pluto:
+	6 mljrd km maasta
+	-229C
+	0.0632g
+	0.000657462 valo

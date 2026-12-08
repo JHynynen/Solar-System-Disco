@@ -9,6 +9,10 @@ public class singleUseButton : Interactive
         pressed = new UnityEvent();
     }
 
+    void Update(){
+        
+    }
+
     public new void Interact(){
         pressed.Invoke();
     }

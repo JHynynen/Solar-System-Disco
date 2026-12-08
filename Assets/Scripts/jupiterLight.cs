@@ -3,18 +3,21 @@ using UnityEngine.Events;
 
 public class jupiterLight : MonoBehaviour
 {
-    [SerializeField] Light lampLight;
+    [SerializeField] Light[] lampLights;
     [SerializeField] Material lampMaterial;
     [SerializeField] singleUseButton button;
 
     void Start() {
-        button.pressed.AddListener(on);
+        button.pressed.AddListener(onButtonPressed);
+        lampMaterial.DisableKeyword("_EMISSION");
     }
 
-    public void on(){
+    public void onButtonPressed(){
         Debug.Log("activate!");
         lampMaterial.EnableKeyword("_EMISSION");
-        lampLight.enabled = true;
+        foreach (Light light in lampLights) {
+            light.enabled = true;
+        }
         button.gameObject.SetActive(false);
     }
 }
