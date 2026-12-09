@@ -7,12 +7,13 @@ public class Grabbable : Interactive
     static Transform grabbed = null;
     static Camera cam = null;
     Rigidbody rb;
-    Vector3 targetPoint = new Vector3(-6.15f,2f,0f);
+    Vector3 targetPoint;
     //float grabDistance = 0f;
 
     private void Start()
     {
         rb = GetComponent<Rigidbody>();
+        targetPoint = GameObject.FindWithTag("Spawner").transform.position;
     }
 
     public new void Interact()

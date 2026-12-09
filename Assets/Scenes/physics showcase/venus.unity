@@ -417,11 +417,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 537691116525717376, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 3.14
+      value: 2.66
       objectReference: {fileID: 0}
     - target: {fileID: 537691116525717376, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 10.01
+      value: 7.94
       objectReference: {fileID: 0}
     - target: {fileID: 537691116525717376, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
       propertyPath: m_LocalRotation.w
@@ -455,18 +455,6 @@ PrefabInstance:
       propertyPath: coord
       value: 
       objectReference: {fileID: 1214117315}
-    - target: {fileID: 1237050939988579482, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 48.8
-      objectReference: {fileID: 0}
-    - target: {fileID: 1237050939988579482, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -2.22
-      objectReference: {fileID: 0}
-    - target: {fileID: 1237050939988579482, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -0
-      objectReference: {fileID: 0}
     - target: {fileID: 6657374891776648303, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
       propertyPath: m_Name
       value: spawnButton
@@ -636,7 +624,7 @@ Light:
   serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 0.95686275, b: 0.8392157, a: 1}
-  m_Intensity: 0.017
+  m_Intensity: 0.02975
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208

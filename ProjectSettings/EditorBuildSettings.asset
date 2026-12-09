@@ -20,6 +20,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/physics showcase/venus.unity
     guid: e160cde975f924a43834481353f00f05
+  - enabled: 1
+    path: Assets/Scenes/physics showcase/jupiter.unity
+    guid: 2dc50904187773f4888d592ba7d0faa3
+  - enabled: 1
+    path: Assets/Scenes/physics showcase/pluto.unity
+    guid: 80533c81341a05b4595d4b910f455e44
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: ea038ade32a58e342b1bd92ac25e0560, type: 2}

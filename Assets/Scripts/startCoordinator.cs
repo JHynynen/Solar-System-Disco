@@ -6,10 +6,11 @@ public class startCoordinator : MonoBehaviour
     [SerializeField] Light lantern;
     [SerializeField] Light sun;
     [SerializeField] GameObject nightButton;
-    [SerializeField] GameObject[] planets;
     [SerializeField] Material daySky;
     [SerializeField] Material nightSky;
     [SerializeField] Material lamp;
+
+    GameObject[] planets;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -18,6 +19,7 @@ public class startCoordinator : MonoBehaviour
         lantern.enabled = false;
         sun.enabled = true;
         nightButton.SetActive(true);
+        planets = GameObject.FindGameObjectsWithTag("Planet");
         foreach (GameObject planet in planets){
             planet.SetActive(false);
         }
@@ -27,6 +29,7 @@ public class startCoordinator : MonoBehaviour
     }
 
     public void nightButtonPressed(){
+        Debug.Log("Night!");
         RenderSettings.skybox = nightSky;
         sun.enabled = false;
         lantern.enabled = true;

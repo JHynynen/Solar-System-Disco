@@ -949,7 +949,7 @@ Light:
   serializedVersion: 13
   m_Type: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_Intensity: 0.59
+  m_Intensity: 1.0325
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -1158,14 +1158,6 @@ PrefabInstance:
       propertyPath: coord
       value: 
       objectReference: {fileID: 2394611766022215034}
-    - target: {fileID: 1237050939988579482, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 37.9
-      objectReference: {fileID: 0}
-    - target: {fileID: 1237050939988579482, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -1.95
-      objectReference: {fileID: 0}
     - target: {fileID: 6657374891776648303, guid: eb53095235c708b498d1ced2d7444d13, type: 3}
       propertyPath: m_Name
       value: spawnButton

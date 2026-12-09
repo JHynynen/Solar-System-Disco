@@ -8,6 +8,9 @@ TagManager:
   - Floor
   - Wall
   - MainMenu
+  - Planet
+  - Spawner
+  - GameMaster
   layers:
   - Default
   - TransparentFX

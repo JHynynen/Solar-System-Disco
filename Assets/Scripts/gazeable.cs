@@ -6,10 +6,9 @@ public class gazeable : Interactive
 {
     Canvas infoScreen;
     CameraInteract interactor;
-    bool isDisplaying;
+    bool isDisplaying = false;
     [SerializeField] string info;
     [SerializeField] string scene;
-    private Camera cam;
 
     void Start()
     {
@@ -17,11 +16,10 @@ public class gazeable : Interactive
         interactor = Camera.main.GetComponentsInChildren<CameraInteract>()[0];
         infoScreen.enabled = false;
         isDisplaying = false;
-        cam = Camera.main;
-        transform.LookAt(cam.transform, Vector3.up);
     }
 
-    void Update(){
+    void LateUpdate(){
+        transform.LookAt(Camera.main.transform.position, Vector3.up);
         RaycastHit hit = CameraInteract.GetLatestHit();
         if (hit.transform != null && hit.transform.gameObject == this.gameObject){
             if (!isDisplaying){ isDisplaying = true; }
@@ -29,7 +27,6 @@ public class gazeable : Interactive
         else if (isDisplaying) { isDisplaying = false; }
 
         if (infoScreen.enabled != isDisplaying) { infoScreen.enabled = isDisplaying; }
-
     }
 
     public new void Interact(){

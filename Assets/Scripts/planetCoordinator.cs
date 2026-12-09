@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class planetCoordinator : MonoBehaviour
 {
-    [SerializeField] GameObject spawnButton;
     [SerializeField] Light sun;
     [SerializeField] float gravity;
     [SerializeField] float temperature;
